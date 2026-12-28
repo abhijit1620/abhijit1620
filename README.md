@@ -19,6 +19,7 @@
 - 🛠️ I ship **production web + mobile apps**: Flutter, Django, PostgreSQL, AWS
 - 🧠 I build **AI systems**: LLM fine-tuning (LoRA), RAG with LangGraph, computer vision
 - 📄 **2 peer-reviewed publications** in applied deep learning (IJRASET, IJERCCE)
+- 💼 AI Engineer at **Motivus Innovation** (since Oct 2026)
 - 🎓 B.Tech CSE (AI & ML) · ex-intern at **Ethara.AI**, **Zidio** and **HCLTech** · GDG On Campus Co-Organizer
 - 💬 Have an idea or a messy process? I can take it from sketch to a working app. [Let's talk](mailto:abhijitsharma.ab@gmail.com)
 
@@ -43,11 +44,11 @@ Control-room website · Android driver app · cloud backend, designed, built and
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Fine-Tuned Python Coding Assistant**](https://github.com/abhijit1620/finetune-python-assistant) · [live demo](https://huggingface.co/spaces/abhijit1620/python-coding-assistant) | Qwen2.5-0.5B fine-tuned with LoRA on 18k Python instructions | PyTorch · PEFT · Hugging Face |
+| [**Fine-Tuned Python Coding Assistant**](https://github.com/abhijit1620/finetune-python-assistant) · [live demo](https://huggingface.co/spaces/abhijit1620/python-coding-assistant) | Qwen2.5-0.5B fine-tuned with LoRA on 3,000 Python instructions | PyTorch · PEFT · Hugging Face |
 | [**Agentic AI RAG Chatbot**](https://github.com/abhijit1620/agentic-ai-rag) | Answers only from its knowledge base, refuses out-of-scope questions | LangGraph · Pinecone · Gemini · FastAPI |
+| **HRM Platform** · *freelance project* | Attendance, leave, documents and payroll: web dashboard for HR and managers, Android app for employees | Flutter · Node.js · Firebase |
 | [**AI NeuroAssist**](https://github.com/abhijit1620/AI-NeuroAssist-For-Paralyzed-Patients) | Paralyzed patients type & speak with eye movement and blinks · *published, IJRASET* | MediaPipe · OpenCV · Python |
 | [**FusionNet**](https://github.com/abhijit1620/Multimodal-Stress-Detection) | Multimodal stress detection, 83% accuracy on WESAD & DEAP · *published, IJERCCE* | PyTorch · TensorFlow |
-| [**Stock Forecasting**](https://github.com/abhijit1620/Time-series-stock-forecasting-analysis) | ARIMA, SARIMA, Prophet & LSTM in a Streamlit app | Python · Streamlit |
 
 ---
 
