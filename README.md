@@ -46,7 +46,7 @@ Control-room website · Android driver app · cloud backend, designed, built and
 |---|---|---|
 | [**Fine-Tuned Python Coding Assistant**](https://github.com/abhijit1620/finetune-python-assistant) · [live demo](https://huggingface.co/spaces/abhijit1620/python-coding-assistant) | Qwen2.5-0.5B fine-tuned with LoRA on 3,000 Python instructions | PyTorch · PEFT · Hugging Face |
 | [**Agentic AI RAG Chatbot**](https://github.com/abhijit1620/agentic-ai-rag) | Answers only from its knowledge base, refuses out-of-scope questions | LangGraph · Pinecone · Gemini · FastAPI |
-| **HRM Platform** · *freelance project* | Attendance, leave, documents and payroll: web dashboard for HR and managers, Android app for employees | Flutter · Node.js · Firebase |
+| **HRM Platform** | Attendance, leave, documents and payroll: web dashboard for HR and managers, Android app for employees | Flutter · Node.js · Firebase |
 | [**AI NeuroAssist**](https://github.com/abhijit1620/AI-NeuroAssist-For-Paralyzed-Patients) | Paralyzed patients type & speak with eye movement and blinks · *published, IJRASET* | MediaPipe · OpenCV · Python |
 | [**FusionNet**](https://github.com/abhijit1620/Multimodal-Stress-Detection) | Multimodal stress detection, 83% accuracy on WESAD & DEAP · *published, IJERCCE* | PyTorch · TensorFlow |
 
